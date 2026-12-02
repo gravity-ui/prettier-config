@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2](https://github.com/gravity-ui/prettier-config/compare/v1.1.1...v1.1.2) (2026-12-02)
+
+
+### chore
+
+* bump version ([7a9930e](https://github.com/gravity-ui/prettier-config/commit/7a9930ea36b8c0ee459c531b253aef5171e82f36))
+
 ## [1.1.1](https://github.com/gravity-ui/prettier-config/compare/v1.1.0...v1.1.1) (2026-03-31)
 
 
